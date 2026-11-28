@@ -1,0 +1,23 @@
+#primeiro-span {
+    color: red;
+    font-size: 300px !important;
+    padding: 50px;
+}
+
+span {
+    font-size: 30px;
+    color: rgba(50, 50, 136, 0.735);
+    font-family: fantasy;
+}
+
+.teste {
+    color: pink;
+    padding: 20px;
+    margin: 10px;
+    background-color: rgba(0, 0, 0, 0.244);
+    border-radius: 5px 15px 5px 15px;
+}
+
+#primeiro-span {
+    font-size: 60px;
+}

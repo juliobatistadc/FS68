@@ -11,6 +11,11 @@ BackEnd
 FullStack
     - Faz todo o processo de ponta a ponta
 
+PO
+
+SCRUM MASTER
+
+
 Como funciona o acesso a uma página da web
 
 Linguagens de marcação X linguagens de programação
