@@ -1,14 +1,10 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-img{
-    width: 200px;
-}
-
-section{
+.product-card-container {
     display: flex;
     gap: 12px;
     background-color: rgb(216, 216, 216);
@@ -18,10 +14,14 @@ section{
     padding: 20px 0;
 }
 
-div{
+.product-card {
     display: flex;
     flex-direction: column;
     padding: 5px;
     border-radius: 5px;
     background-color: white;
+
+    img {
+        width: 200px;
+    }
 }
