@@ -12,6 +12,7 @@
     max-width: 100%;
     justify-content: center;
     padding: 20px 0;
+    list-style: none;
 }
 
 .product-card {
@@ -24,4 +25,11 @@
     img {
         width: 200px;
     }
+}
+.menu{
+
+}
+
+.menu-item{
+
 }
