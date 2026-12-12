@@ -22,7 +22,7 @@
     border-radius: 5px;
     background-color: white;
     position: relative;
-    transition: .5s;
+    transition: .5s ease-in-out;
     
     img {
         transition: .5s;
@@ -46,5 +46,37 @@
 
     img{
         scale: 1.1;
+    }
+}
+
+.menu{
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    font-size: larger;
+
+    .menu-list{
+        display: flex;
+    }
+}
+
+.sub-menu{
+    display: none;
+    position: absolute;
+    top: 45px;
+    transition: 2s top;
+}
+
+.menu-item{
+    position: relative;
+}
+
+.menu-item:hover{
+    .sub-menu{
+        display: block;
+        top: 25px;
     }
 }
